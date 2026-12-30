@@ -19,6 +19,13 @@ Contributed to backend development, software architecture, and project planning 
 - Contributed to testing and validating yearly progression and statistical summary functionality.
 
 
+### Libraries and Technologies
+- Frontend: TypeScript, React, Vite, Konva
+- Backend: Node.js, Express, TypeScript
+- Database: PostgreSQL, Neon, Prisma, ORM
+- Testing: Vitest, Supertest
+- Development Tools: Git, GitHub, GitHub Actions
+
 ## Running the Application
 
 Re:Planet requires both the frontend and backend to run. Start the frontend first, then start the backend in a separate terminal.
@@ -62,13 +69,6 @@ Team-12/
 ---
 
 ## Frontend
-
-### Libraries and Technologies
-- Frontend: TypeScript, React, Vite, Konva
-- Backend: Node.js, Express, TypeScript
-- Database: PostgreSQL, Neon, Prisma, ORM
-- Testing: Vitest, Supertest
-- Development Tools: Git, GitHub, GitHub Actions
 
 ### Project Structure
 
