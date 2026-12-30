@@ -4,6 +4,19 @@ Re:Planet is an educational sustainability and city-building game designed to te
 Through city management, infrastructure development, and interactive mini-games, players learn about renewable energy, waste management, and the environmental consequences of everyday decisions.
 
 ## Key Features
+- City Management: Build and upgrade infrastructure while managing limited resources.
+- Environmental Sustainability: Balance economic growth and population happiness while minimizing pollution.
+- Yearly Progression: Advance through in-game years and review changes to city statistics.
+- Interactive Mini-Games: Learn about renewable energy, waste sorting, and environmental challenges.
+- City Statistics: Track money, happiness, population, and pollution as the city develops.
+
+## My Contributions
+Contributed to backend development, software architecture, and project planning as part of a collaborative development team.
+- Developed backend functionality for yearly city progression and statistical summaries, calculating changes in money, happiness, population, and pollution.
+- Worked on organizing yearly progression and summary calculations into reusable backend service functions.
+- Authored a software architecture quality attribute scenario focused on modifiability, maintainability, and modular design.
+- Participated in defining gameplay requirements, educational objectives, and user stories.
+- Contributed to testing and validating yearly progression and statistical summary functionality.
 
 
 ## Running the Application
@@ -51,11 +64,11 @@ Team-12/
 ## Frontend
 
 ### Libraries and Technologies
-
-- TypeScript
-- Vite
-- Konva
-- Vitest
+Frontend: TypeScript, React, Vite, Konva
+Backend: Node.js, Express, TypeScript
+Database: PostgreSQL, Neon, Prisma, ORM
+Testing: Vitest, Supertest
+Development Tools: Git, GitHub, GitHub Actions
 
 ### Project Structure
 
