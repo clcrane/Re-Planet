@@ -1,5 +1,10 @@
 # Re:Planet
-A game that teaches K-12 students about climate change by having them plan and build a city while keeping the pollution low.
+Re:Planet is an educational sustainability and city-building game designed to teach middle school students about climate change and environmental responsibility. Players take on the role of a mayor on a newly discovered planet, building and managing a city while balancing economic growth, population happiness, and environmental impact.
+
+Through city management, infrastructure development, and interactive mini-games, players learn about renewable energy, waste management, and the environmental consequences of everyday decisions.
+
+## Key Features
+
 
 ## Running the Application
 
