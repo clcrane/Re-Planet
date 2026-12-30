@@ -19,7 +19,7 @@ Contributed to backend development, software architecture, and project planning 
 - Contributed to testing and validating yearly progression and statistical summary functionality.
 
 
-### Libraries and Technologies
+## Libraries and Technologies
 - Frontend: TypeScript, React, Vite, Konva
 - Backend: Node.js, Express, TypeScript
 - Database: PostgreSQL, Neon, Prisma, ORM
