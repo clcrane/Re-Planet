@@ -64,11 +64,11 @@ Team-12/
 ## Frontend
 
 ### Libraries and Technologies
-Frontend: TypeScript, React, Vite, Konva
-Backend: Node.js, Express, TypeScript
-Database: PostgreSQL, Neon, Prisma, ORM
-Testing: Vitest, Supertest
-Development Tools: Git, GitHub, GitHub Actions
+- Frontend: TypeScript, React, Vite, Konva
+- Backend: Node.js, Express, TypeScript
+- Database: PostgreSQL, Neon, Prisma, ORM
+- Testing: Vitest, Supertest
+- Development Tools: Git, GitHub, GitHub Actions
 
 ### Project Structure
 
@@ -130,18 +130,6 @@ frontend/
 ---
 
 ## Backend
-
-### Libraries and Technologies
-
-- TypeScript
-- Node.js
-- Express 5
-- Neon PostgreSQL
-- Prisma ORM
-- JWT (JSON Web Tokens)
-- bcryptjs
-- Vitest
-- Supertest
 
 ### Project Structure
 
